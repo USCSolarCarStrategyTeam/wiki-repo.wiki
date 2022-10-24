@@ -3,20 +3,20 @@
 # Table of Contents
 * [[Electrical Subteam|Electrical Subteam]]
   * [[Safety Protocol|Safety Protocol]]
-  * [[Start-up Procedure|Start-up Procedure]]
-  * Battery
+  * [[Battery|Battery]
     * [[Battery Array|Battery Array]]
     * [[Battery Box|Battery Box]]
     * [[Battery Management System|Battery Management System]]
     * [[Rear Shelf|Rear Shelf]]
     * [[Fiberglass Boxes|Fiberglass Boxes]]
-  * Solar
+  * [[Solar|Solar]]
     * [[Solar Panels|Solar Panels]]
     * [[Solar Panel Wiring|Solar Panel Wiring]]
     * [[Encapsulation|Encapsulation]]
     * [[Panel Testbench|Panel Testbench]]
+  * [[Start-up Procedure|Start-up Procedure]]
   * [[E-Stop|E-Stop]]
-  * Skills
+  * [[Skills|Skills]]
     * [[Soldering|Soldering]]
     * [[Spot Welding|Spot Welding]]
     * [[KiCAD|KiCAD]]
