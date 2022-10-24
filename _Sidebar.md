@@ -3,7 +3,7 @@
 # Table of Contents
 * [[Electrical Subteam|Electrical Subteam]]
   * [[Safety Protocol|Safety Protocol]]
-  * [[Battery|Battery]
+  * [[Battery|Battery]]
     * [[Battery Array|Battery Array]]
     * [[Battery Box|Battery Box]]
     * [[Battery Management System|Battery Management System]]
