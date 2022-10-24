@@ -1,4 +1,5 @@
-![](https://github.com/USCSolarCarStrategyTeam/wiki-repo/blob/main/logo.png)
+<img src="https://github.com/USCSolarCarStrategyTeam/wiki-repo/blob/main/logo.png" width="300" height="319" />
+
 # Table of Contents
 * [[Electrical Subteam|Electrical Subteam]]
   * [[Safety|Safety]]
