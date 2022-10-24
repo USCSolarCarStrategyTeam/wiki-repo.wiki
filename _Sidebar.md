@@ -18,7 +18,7 @@
   * [[E-Stop|E-Stop]]
   * Skills
     * [[Soldering|Soldering]]
-    * [[Spot Welding|Spot Welding]]]
+    * [[Spot Welding|Spot Welding]]
     * [[KiCAD|KiCAD]]
 * [[Mechanical Subteam|Mechanical Subteam]]
 * [[Programming Subteam|Programming Subteam]]
