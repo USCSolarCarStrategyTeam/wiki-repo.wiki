@@ -16,6 +16,8 @@
     * [[Panel Testbench|Panel Testbench]]
   * [[Start-up Procedure|Start-up Procedure]]
   * [[E-Stop|E-Stop]]
+  * [[Telemetry|Telemetry]]
+  * [[Steering and Braking|Steering and Braking]]
   * [[Skills|Skills]]
     * [[Soldering|Soldering]]
     * [[Spot Welding|Spot Welding]]
