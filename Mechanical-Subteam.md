@@ -1,10 +1,10 @@
-The Mechanical Team is in charge of building the body and frame of the car as well as integrating the suspension, braking, steering and battery cooling systems. With such a wide range of tasks, we further split the mechanical team into sub-teams specializing in Aero/Structures, Brakes/Wheels, and Suspension/Steering
+The Mechanical Team is in charge of building the body and frame of the car as well as integrating the suspension, braking, steering and battery cooling systems. With such a wide range of tasks, we further split the mechanical team into sub-teams specializing in Aero/Structures, Brakes/Wheels, and Suspension/Steering.
 
-# [[Aero/Strucutres|Aero/Structures]]
-short desc
+# [[Aero/Structures|Aero/Structures]]
+The main job of the Aero/Structures team is to design the frame and shell of the car to ensure it satisfies both the aerodynamic and structural needs of the vehicle. The team analyzes these structures using SOLIDWORKS to ensure that the designs are suitable for the safety of our, and other, drivers during the race.
 
-# [[Chassis|Chassis]]
-short desc
+# [[Brakes/Wheels|Brakes/Wheels]]
+Our Brakes/Wheels team is in charge of designing, assembling, and testing the wheels of the car and the braking systems that are attached to them. This team follows strict regulations given to us by the competition for the efficacy and reliability of our brakes.
 
-# [[Steering and Braking|Steering and Braking]]
-short desc
+# [[Suspension/Steering|Suspension/Steering]]
+The Suspension/Steering team handles the design and implementation of the suspension system and the steering rack and rod.
