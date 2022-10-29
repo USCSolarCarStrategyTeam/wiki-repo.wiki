@@ -23,4 +23,7 @@
     * [[Spot Welding|Spot Welding]]
     * [[KiCAD|KiCAD]]
 * [[Mechanical Subteam|Mechanical Subteam]]
+  * [[Aero/Structures|Aero/Structures]]
+  * [[Brakes/Wheels|Brakes/Wheels]]
+  * [[Suspension/Steering|Suspension/Steering]]
 * [[Programming Subteam|Programming Subteam]]
