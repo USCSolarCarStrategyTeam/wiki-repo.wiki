@@ -9,4 +9,4 @@ The Driver Box refers to the space the driver resides in while driving in as wel
 As the skeleton of a car, the Chassis provides the structural integrity to keep the driver safe.
 
 # [[Outer Shell|Outer Shell]]
-The Outer Shell covers the driver all moving parts of the car to protect the internal components from the elements
+The Outer Shell covers the driver all moving parts of the car to protect the internal components from the elements.
