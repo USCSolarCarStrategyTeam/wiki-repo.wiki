@@ -2,10 +2,10 @@ The main job of the Aero/Structures team is to design the frame and shell of the
 
 Here are the parts of the car we are responsible for:
 # [[Driver Box|Driver Box]]
-short desc
+The Driver Box refers to the space the driver resides in while driving in as well as all the components the driver interacts with directly.
 
 # [[Chassis and Roll Cage|Chassis and Roll Cage]]
-short desc
+As the skeleton of a car, the Chassis provides the structural integrity to keep the driver safe.
 
 # [[Outer Shell|Outer Shell]]
-short desc
+The Outer Shell covers the driver all moving parts of the car to protect the internal components from the elements
