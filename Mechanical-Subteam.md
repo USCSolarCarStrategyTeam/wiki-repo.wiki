@@ -7,4 +7,4 @@ The main job of the Aero/Structures team is to design the frame and shell of the
 Our Brakes/Wheels team is in charge of designing, assembling, and testing the wheels of the car and the braking systems that are attached to them. This team follows strict regulations given to us by the competition for the efficacy and reliability of our brakes.
 
 # [[Suspension and Steering Division|Suspension and Steering Division]]
-The Suspension/Steering team handles the design and implementation of the suspension system and the steering rack and rod.
+The Suspension/Steering team handles the design and implementation of the suspension system and the steering rack and rod. This allows us to better adapt to road conditions, increase driver comfort, and steer the vehicle.
