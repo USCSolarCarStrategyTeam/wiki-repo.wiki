@@ -4,3 +4,9 @@ Desc
 Desc
 
 # [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
+
+## 10.5 Brakes
+
+#### 10.5.A Configuration
+###### Solar cars must have a dual, balanced braking system so that if one system should fail, the solar car can still be stopped. The two systems must be operationally independent and must operate from a single foot pedal.
+The braking system can be front/rear or redundant front. Left/right redundancy is not permitted. Hydraulic systems must have separate master cylinders. Regenerative brakes may not be considered as one of the braking systems.
