@@ -30,7 +30,10 @@ Desc
 ###### 10.3.B.2 Multi-Occupant solar cars shall be designed to carry more than one occupant
 ###### 10.3.B.3 Each solar car occupant must have a seat that faces forward at an angle less than 10 degrees from the forward direction of travel
 ###### 10.3.B.4 Each seat must have a back and a head restraint per Reg 10.3.A.13 (above). The distance from the hip point to the top of the head restraint must be at least 800 mm for front seats and those of a single-occupant solar car and at least 750 mm for rear seats. (49 CFR 571.202a - Standard No. 202a; Head restraints). The hip point may be approximated as shown in the diagram below. Any additional seat padding must be included in this measurement
-[[Definition of Hip Point|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A260%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C343%2C0%5D]]
+###### [[Definition of Hip Point|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A260%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C343%2C0%5D]]
 ###### 10.3.B.5 Each occupant's heels must be below their Hip Point
 ###### 10.3.B.6 The angle between each occupant's shoulders, hips and knees must be more than 90 degrees.
 ###### 10.3.B.7 Any additional seat padding must be positively secured to the seat
+
+## 10.3.C Occupant Space
+###### 10.3.C.1 The occupant
