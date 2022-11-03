@@ -36,4 +36,6 @@ Desc
 ###### 10.3.B.7 Any additional seat padding must be positively secured to the seat
 
 ## 10.3.C Occupant Space
-###### 10.3.C.1 The occupant
+###### 10.3.C.1 The occupant space for each occupant's upper torso shall be defined by an arc defined with an 835 mm radius measured from the hip point as defined in [[Appendix B|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A400%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C732%2C0%5D]] of the occupant and projects forward 45 degrees from vertical, 25 degrees rearwards and 7 degrees side-to-side from the centerline of the occupant. These numbers may need to be adjusted for your driver
+###### 10.3.C.2 The solar car structure, including the windshield must lie wholly outside the occupant space. The steering wheel, mirrors, seat backs, and head restraints may be inside the occupant space but must be designed to minimize the risk of injury to the occupant.
+###### 10.3.C.3 The driver's head must be above and behind the driver's feet. The seat must be appropriately constructed with a solid base and back rest
