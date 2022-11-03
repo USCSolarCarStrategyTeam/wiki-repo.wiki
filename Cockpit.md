@@ -1,4 +1,4 @@
-Desc
+The Cockpit refers to the space the driver will reside and all the items within that they will interact with such as the seat and seat-belt. *(Editors note: this page might need to be split into Occupant Cell and Space, Seats and seat-belt, and Belly Pan)*
 
 # Methods
 Desc
