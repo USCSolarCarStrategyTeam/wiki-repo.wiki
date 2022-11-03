@@ -25,7 +25,7 @@ Desc
 ###### 10.3.A.15 Any composite panels rigidly attached to the Occupant Cell within 500 mm of the center of an occupant's head in a normal seated position and above the top of the occupant's shoulders shall have shatter resistant fabric (such as Kevlar or Dyneema) applied to the interior surface of the panel. The layer or layers shall total at least 5 oz/yd<sup>2</sup> of fabric weight
 ###### ***In this context, "rigidly attached" includes any panel that is part of the occupant cell structure, or bolted or bonded to the Occupant Cell. This does not include panels that are part of a removable top shell held on by an array attachment system as described in 10.1.C (below). This regulation in no way allows for composite roll cages. It addresses composites that are not part of the Occupant Cell structure, but near the occupant's head or neck, as well as Occupant Cell panels below the shoulder, but near the driver's head or neck. The protection layers should have the minimum feasible number of cuts or breaks needed to conform to surface curvature***
 
-## 10.3.B Occupant Seats
+#### 10.3.B Occupant Seats
 ###### 10.3.B.1 Single-Occupant solar cars shall only have one seat
 ###### 10.3.B.2 Multi-Occupant solar cars shall be designed to carry more than one occupant
 ###### 10.3.B.3 Each solar car occupant must have a seat that faces forward at an angle less than 10 degrees from the forward direction of travel
@@ -35,7 +35,22 @@ Desc
 ###### 10.3.B.6 The angle between each occupant's shoulders, hips and knees must be more than 90 degrees.
 ###### 10.3.B.7 Any additional seat padding must be positively secured to the seat
 
-## 10.3.C Occupant Space
+#### 10.3.C Occupant Space
 ###### 10.3.C.1 The occupant space for each occupant's upper torso shall be defined by an arc defined with an 835 mm radius measured from the hip point as defined in [[Appendix B|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A400%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C732%2C0%5D]] of the occupant and projects forward 45 degrees from vertical, 25 degrees rearwards and 7 degrees side-to-side from the centerline of the occupant. These numbers may need to be adjusted for your driver
 ###### 10.3.C.2 The solar car structure, including the windshield must lie wholly outside the occupant space. The steering wheel, mirrors, seat backs, and head restraints may be inside the occupant space but must be designed to minimize the risk of injury to the occupant.
 ###### 10.3.C.3 The driver's head must be above and behind the driver's feet. The seat must be appropriately constructed with a solid base and back rest
+
+#### 10.3.D Belly Pan
+###### The cockpit must be equipped with a full belly pan to isolate the occupants from the road. The belly pan must be strong enough to support the full weight of each occupant. Each occupant's torso and limbs must be above the lower element of the structural chassis
+
+#### 10.3.E Safety Belts
+###### 10.3.E.1 All solar cars must be equipped with a minimum of a 5-point lap and shoulder belt harness system for each occupant
+###### 10.3.E.2 The use of safety belts is mandatory
+###### 10.3.E.3 The safety belts must be installed and attached securely to the structural chassis, as recommended by the manufacturer. Safety belt mounts should be designed to resist the same impact loads that the safety cell is designed for (Reg 10.3.A.8, above).
+###### 10.3.E.4 If the belt passes through the seat, it must pass through without wrinkling, crimping, or bending the belt excessively. All sharp edges shall be removed or covered to prevent cutting or fraying of the belt.
+###### 10.3.E.5 Only safety belt system manufactured and certified to FIA 8853/98, FIA 8853-2016, SFI 16.1, SFI 16.5, or SFI 16.6 are allowed. Any modifications must be approved by the manufacturer.
+###### 10.3.E.6 The placement of the attachment points for the seat belt harness shall be as follows (unless otherwise specified by the manufacturer):
+###### 10.3.E.7 The shoulder straps attachment point shall be rearwards between horizontal and highest of 30 degrees below horizontal and perpendicular to the occupant's spine or seat back. [[Image|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A262%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C370%2C0%5D]]
+###### 10.3.E.8 The shoulder belts shall be spaced wide enough apart to not squeeze on the neck, but narrowly enough that they will not fall off the shoulders. The mounting points shall extend backward and go inward by approximately one unit for every two units that the mounting point is located behind the point that the belt leaves the shoulder [[Image|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A266%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C732%2C0%5D]]
+###### 10.3.E.9 The lab belt attachment point shall be downwards and rearwards from the occupant's lap between 60 and 80 degrees from horizontal. The ends of the belt need to be well below the lap of the driver [[Image|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A266%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C532%2C0%5D]]
+###### 10.3.E.10 The anti-submarine belt attachment shall be approximately 10 degrees forward of plane of shoulder belts for 5-point or approximately 20 degrees rearward of plane of shoulder belts for 6-point belts [[Images|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf#%5B%7B%22num%22%3A267%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C51%2C732%2C0%5D]]
