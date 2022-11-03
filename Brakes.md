@@ -12,4 +12,4 @@ Desc
 ###### The braking system can be front/rear or redundant front. Left/right redundancy is not permitted. Hydraulic systems must have separate master cylinders. Regenerative brakes may not be considered as one of the braking systems.
 
 #### 10.5.B Brake Pads
-###### Each brake pad used in the braking systems must have a contact area with the brake disk that is greater than 6.0 cm{^2}, and the pad must have full contact with the brake rotor. Pads must initially be at least 6 mm thick including the backing plate when installed on the car.
+###### Each brake pad used in the braking systems must have a contact area with the brake disk that is greater than 6.0 cm<sup>2</sup>, and the pad must have full contact with the brake rotor. Pads must initially be at least 6 mm thick including the backing plate when installed on the car.
