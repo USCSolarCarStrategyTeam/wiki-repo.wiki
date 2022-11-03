@@ -24,7 +24,7 @@
     * [[KiCAD|KiCAD]]
 * [[Mechanical Subteam|Mechanical Subteam]]
   * [[Aero and Structures Division|Aero and Structures Division]]
-    * [[Driver Box|Driver Box]]
+    * [[Cockpit|Cockpit]]
     * [[Chassis and Roll Cage|Chassis and Roll Cage]]
     * [[Outer Shell|Outer Shell]]
   * [[Brakes and Wheels Division|Brakes and Wheels Division]]
