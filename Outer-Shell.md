@@ -1,4 +1,4 @@
-The Outer Shell covers the driver all moving parts of the car to protect the internal components from the elements. 
+The Outer Shell covers the driver all moving parts of the car to protect outside observers as well as the internal components from the elements. 
 
 # Methods
 We plan on constructing the outer shell from Carbon Fiber
