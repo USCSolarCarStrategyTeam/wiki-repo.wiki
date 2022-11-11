@@ -2,10 +2,10 @@ The main job of the [[Mechanical Subteam's|Mechanical Subteam]] Aero/Structures 
 
 Here are the parts of the car this Division is responsible for:
 
-# [[Driver Box|Driver Box]]
+# [[Cockpit|Cockpit]]
 The Driver Box refers to the space the driver resides in while driving in as well as all the components the driver interacts with directly.
 
-# [[Chassis and Roll Cage|Chassis and Roll Cage]]
+# [[Chassis|Chassis]]
 As the skeleton of a car, the Chassis provides the structural integrity to keep the driver safe.
 
 # [[Outer Shell|Outer Shell]]
