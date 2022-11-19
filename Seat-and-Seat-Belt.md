@@ -1,7 +1,7 @@
 The Seat and Seat-belt are elements of the [[Cockpit|Cockpit]] that ensure comfort and safety to the driver of the vehicle
 
 # Methods
-The Seat we currently have is a [[JEGS Pro High Back II Race Seat (Black)|https://www.jegs.com/i/JEGS/555/70250/10002/-1?CAWELAID=1710890554&CAGPSPN=pla&CAAGID=39714413703&CATCI=pla-171302082311&CATARGETID=230006180039220998&cadevice=c&gclid=CjwKCAiA07PRBRBJEiwAS20SINp3h0pDMtu43cvb7xw56_Fy7X-oeWUNTdxgr_mwgMqfWNX8Z-ZoVhoCGW4QAvD_BwE]]. In the future, we might purchase the [[seat cover|https://www.jegs.com/i/JEGS/555/70281/10002/-1]]
+The Seat we currently have is a [[JEGS Pro High Back Race Seat (Black)|https://www.jegs.com/i/JEGS/555/70200/10002/-1]]. In the future, we might purchase the [[seat cover|https://www.jegs.com/i/JEGS/555/70271/10002/-1]]
 
 The Harness we currently have is a [[G-FORCE Latch and Link Individual Shoulder Harness Sets 6000BU|https://www.summitracing.com/parts/gfr-6000bu]]
 
