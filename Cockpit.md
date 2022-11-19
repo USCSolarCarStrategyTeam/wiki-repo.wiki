@@ -1,7 +1,9 @@
-The Cockpit refers to the space the driver will reside and all the items within that they will interact with such as the seat and seat-belt. *(Editors note: this page might need to be split into Occupant Cell and Space, Seats and seat-belt, and Belly Pan)*
+The Cockpit refers to the space the driver will reside and all the items within that they will interact with such as the seat and seat-belt. 
+For more details, look at the pages below:
 
-# Methods
-Desc
+* [[Occupant Cell and Space|Occupant Cell and Space]]
+* [[Seat and Seat-Belt|Seat and Seat-Belt]]
+* [[Belly Pan|Belly Pan]]
 
 # [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
 
