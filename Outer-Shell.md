@@ -1,4 +1,5 @@
 The Outer Shell covers the driver all moving parts of the car to protect outside observers as well as the internal components from the elements. 
+* Click here for information about the [[Crush Zone|Crush Zone]]
 
 # Methods
 We plan on constructing the outer shell from Carbon Fiber
