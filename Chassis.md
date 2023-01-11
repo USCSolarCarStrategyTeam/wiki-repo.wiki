@@ -1,4 +1,6 @@
-Desc
+The chassis refers to the tubular frame of the Solar Car. For information about its components, look at the pages below
+* [[Crush Zone|Crush Zone]]
+* [[Roll Cage| Roll Cage]]
 
 # Methods
 Desc
