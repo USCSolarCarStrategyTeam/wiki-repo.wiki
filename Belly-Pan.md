@@ -1,4 +1,6 @@
-The Belly Pan is essentially the floor of the car, encompassing the legs of the occupant and sealing the occupant space from the road. It is an element of the [[Cockpit|Cockpit]]
+*This is an element of the [[Cockpit|Cockpit]]*  
+  
+The Belly Pan is essentially the floor of the car, encompassing the legs of the occupant and sealing the occupant space from the road.
 
 # Methods
 The belly pan was cut from a large metal sheet to the approximate dimensions: 67.1875" x 28.875". From this, we want it to span a length of 48.5975" and have a height of about 9.6584". It will be welded to (starting at the very front of the car) the second (2<sup>nd</sup>) horizontal bar to the sixth (6<sup>th</sup>) horizontal bar. **(Insert picture for clarity)**
