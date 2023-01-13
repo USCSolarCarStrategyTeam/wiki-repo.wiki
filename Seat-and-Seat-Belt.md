@@ -5,7 +5,7 @@ The Seat and Seat-belt ensure the comfort and safety to the driver of the vehicl
 # Methods
 The Seat we currently have is a [[JEGS Pro High Back Race Seat (Black)|https://www.jegs.com/i/JEGS/555/70200/10002/-1]]. In the future, we might purchase the [[seat cover|https://www.jegs.com/i/JEGS/555/70271/10002/-1]].
 
-The Harness we currently have is a [[G-FORCE Latch and Link Individual Shoulder Harness Sets 6000BU|https://www.summitracing.com/parts/gfr-6000bu]]
+The Harness we currently have is a [[STVMotorSports 5 Point Cam Lock Racing Harness|https://stvmotorsports.com/shop/harnesses/5-point-cam-lock-racing-harness/]]
 
 # [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
 
