@@ -1,4 +1,6 @@
-The Seat and Seat-belt are elements of the [[Cockpit|Cockpit]] that ensure the comfort and safety to the driver of the vehicle
+*These are elements of the [[Cockpit|Cockpit]]*  
+  
+The Seat and Seat-belt ensure the comfort and safety to the driver of the vehicle
 
 # Methods
 The Seat we currently have is a [[JEGS Pro High Back Race Seat (Black)|https://www.jegs.com/i/JEGS/555/70200/10002/-1]]. In the future, we might purchase the [[seat cover|https://www.jegs.com/i/JEGS/555/70271/10002/-1]].
