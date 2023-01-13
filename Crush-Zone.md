@@ -1,4 +1,4 @@
-*This is a subpage of the [[Chassis|Chassis]]*  
+*This is an element of the [[Chassis|Chassis]]*  
   
 The Crush zone is the portion of the car designed to compress in the event of a crash. It is comprised of two components: The Side crush zones and the Front/Rear Crush zones.
 
