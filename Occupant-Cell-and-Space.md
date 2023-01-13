@@ -1,4 +1,6 @@
-The Occupant Cell refers to the combination of the solar car structural chassis and roll cage, encompassing the occupant in all directions. The Occupant Space is defined by an arc defined with a 835mm radius measured from the hip point; this comprises the occupant's upper torso. These are elements of the [[Cockpit|Cockpit]]
+*These are elements of the [[Cockpit|Cockpit]]*  
+  
+The Occupant Cell refers to the combination of the solar car structural chassis and roll cage, encompassing the occupant in all directions. The Occupant Space is defined by an arc defined with a 835mm radius measured from the hip point; this comprises the occupant's upper torso.   
 
 # Methods
 desc
