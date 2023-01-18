@@ -3,7 +3,7 @@ Desc
 # Methods
 Desc
 
-# [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
+# [[Relevant Regulations|Regulations]]
  ## 10.2: Tire and Wheel Requirements
   #### 10.2.A: Wheel Configuration
    ###### 10.2.A.1: Single-Occupant class vehicles shall have at least three (3) wheels. Multi-Occupant class vehicles shall have four (4) wheels. All wheels shall be in contact with the ground at all times.
