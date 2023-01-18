@@ -1,6 +1,7 @@
 ![](https://github.com/USCSolarCarStrategyTeam/wiki-repo/blob/main/img/logo.png)
 
 # Table of Contents
+* [[Regulations|Regulations]]
 * [[Electrical Subteam|Electrical Subteam]]
   * [[Safety Protocol|Safety Protocol]]
   * [[Battery|Battery]]
