@@ -3,7 +3,7 @@ The Outer Shell covers the driver all moving parts of the car to protect outside
 # Methods
 We plan on constructing the outer shell from Carbon Fiber
 
-# [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
+# [[Relevant Regulations|Regulations]]
  ## 10.1: Body Panels
 ###### All moving or removable body panels and the array must be securely fastened to prevent unintended movement.
   #### 10.1.A: Covers and Shields
