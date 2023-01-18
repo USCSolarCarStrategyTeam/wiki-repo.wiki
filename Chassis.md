@@ -5,7 +5,7 @@ The chassis refers to the tubular frame of the Solar Car. For information about 
 # Methods
 Desc
 
-# [[Relevant Regulations|https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/10/FSGP2023-Regs-EXTERNAL-RELEASE-B.pdf]] (Updated 10/29/22)
+# [[Relevant Regulations|Regulations]]
 
 ## 10.3 Cockpit
 #### 10.3.A
