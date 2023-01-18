@@ -5,7 +5,7 @@ For more details, look at the pages below:
 * [[Seat and Seat-Belt|Seat and Seat-Belt]]
 * [[Belly Pan|Belly Pan]]
 
-# [[Relevant Regulations|Regulations]] (Updated 10/29/22)
+# [[Relevant Regulations|Regulations]]
 
 ## 10.3 Cockpit
 #### 10.3.A Occupant Cell
