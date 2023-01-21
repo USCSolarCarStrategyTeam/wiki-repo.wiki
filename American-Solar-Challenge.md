@@ -12,7 +12,7 @@ Note: We should attend their [[Conferences|https://www.americansolarchallenge.or
 # [[Regulations|Regulations]]
 
 # Contacts
-* [[ASC Regs (ascregs@americansolarchallenge.org)|ascregs@americansolarchallenge.org]]
+* [[ASC Regs|ascregs@americansolarchallenge.org]]
 * [[ASC Teams (ascteams@americansolarchallenge.org)|ascteams@americansolarchallenge.org]]
 * [[ASC Info (ascinfo@americansolarchallenge.org)|ascinfo@americansolarchallenge.org]]
 Additionally, see *Solar Car Project Manager Transition Document* or contact an E-board member
