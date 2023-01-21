@@ -5,7 +5,7 @@ The [[Southern California Solar Car Team|http://uscsolarcar.com/]] is a diverse,
 
 We design the car to follow the [[regulations|Regulations]] as described by the [[American Solar Challenge|American Solar Challenge]].
 
-# Main Subteam Pages
+# Subteam Pages
 * [[Electrical|Electrical Subteam]]
 * [[Mechanical|Mechanical Subteam]]
 * [[Programming|Programming Subteam]]
