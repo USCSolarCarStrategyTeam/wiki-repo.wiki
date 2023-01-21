@@ -11,4 +11,4 @@ The [American Solar Challenge](https://www.americansolarchallenge.org/about/amer
 # [[Regulations|Regulations]]
 
 # Contacts
-## See *Solar Car Project Manager Transition Document* or contact an E-board member
+See *Solar Car Project Manager Transition Document* or contact an E-board member
