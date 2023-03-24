@@ -3,7 +3,14 @@ The chassis refers to the tubular frame of the Solar Car. For information about 
 * [[Roll Cage| Roll Cage]]
 
 # Methods
-Desc
+## Design
+The chassis was designed in Solidworks, keeping in mind requirements from the solar array, occupant space, battery box, turning requirements, etc.
+
+## Fabrication
+The chassis was cut and welded out-of-house by providing the materials and design.
+
+## Integration
+The chassis is welded to the roll cage, bolted to the wheel suspensions, and [] to the shell
 
 # [[Relevant Regulations|Regulations]]
 
