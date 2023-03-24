@@ -18,7 +18,7 @@ The chassis is welded to the roll cage, bolted to the wheel suspensions, and [] 
 #### 10.3.A
 ###### Structural Chassis: is the tubular frame / monocoque composite chassis / hybrid of composite and tubular frame which encompasses the occupant's bodies, and to which the vehicle suspension system is connected
 ###### 10.3.A.8
-######## Each team must provided calculations, certified by the team's certifying reviewer, to show that the Roll Cage will not yield and all other components will not deform by more than 25mm and will not fail (exceed ultimate strength) at any point when subjected to the load cases outlined in Appendix F §3.3, where g is the total gross mass of the vehicle including all occupants and ballast as submitted in the Mechanical PVDR form
+####### Each team must provided calculations, certified by the team's certifying reviewer, to show that the Roll Cage will not yield and all other components will not deform by more than 25mm and will not fail (exceed ultimate strength) at any point when subjected to the load cases outlined in Appendix F §3.3, where g is the total gross mass of the vehicle including all occupants and ballast as submitted in the Mechanical PVDR form
 
 ## F.3 Vehicle Impact Analysis (Mechanical Report Instructions)
 #### F.3.1 Specifications:
