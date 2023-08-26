@@ -1,4 +1,10 @@
-Desc
+We are planning on making a 3-wheeled vehicle with a motor in the back wheel.
+
+The motor is (TODO)
+
+The front rims are (TODO)
+
+The tires are (TODO)
 
 # Methods
 Desc
