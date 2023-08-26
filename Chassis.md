@@ -7,7 +7,9 @@ The chassis refers to the tubular frame of the Solar Car. For information about 
 The chassis was designed in Solidworks, keeping in mind requirements from the solar array, occupant space, battery box, turning requirements, etc.
 
 ## Fabrication
-The chassis was cut and welded out-of-house by providing the materials and design.
+Our first chassis was made out of 4130 chromoly steel and was cut and welded out-of-house by killstress designs . We provided the materials and design to them. Its pipes had an OD of 1.75", contributing to its heavy weight of ~700 lbs
+
+Our second chassis is going to be made from 4130 chromoly steel as well, but the pipes will have an OD of 1". We are planning on getting the frame cut and welded by VR3 Engineering
 
 ## Integration
 The chassis is welded to the roll cage, bolted to the wheel suspensions, and [] to the shell
