@@ -1,5 +1,8 @@
 Some description
 
+# [[Electrical Schematic|https://github.com/USCSolarCarStrategyTeam/Electrical-Schematic]]
+Desc
+
 # [[Operations]]
 Short desc
 
