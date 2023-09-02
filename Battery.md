@@ -1,16 +1,18 @@
 Some desc
 
-# [[Battery Array|Battery Array]]
+# [[Battery Pack]]
 desc
 
-# [[Battery Box|Battery Box]]
+# [[Power Distribution]]
 desc
 
 # [[Battery Management System|Battery Management System]]
 desc
 
-# [[Rear Shelf|Rear Shelf]]
+# [[LV Power Source]]
 desc
 
-# [[Fiberglass Boxes|Fiberglass Boxes]]
+# [[Enclosure]]
 desc
+
+# [[Charging]]
