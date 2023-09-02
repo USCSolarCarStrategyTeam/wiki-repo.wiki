@@ -1,25 +1,16 @@
 Some description
 
-# [[Safety Protocol|Safety Protocol]]
-short desc
+# [[Operations]]
+Short desc
 
-# [[Battery|Battery]]
-short desc
+# [[HV]]
+Short desc
 
-# [[Solar|Solar]]
-short desc
+# [[LV]]
+Short desc
 
-# [[Start-up Procedure|Start-up Procedure]]
-short desc
+# [[Solar]]
+Short desc
 
-# [[E-Stop|E-Stop]]
-short desc
-
-# [[Telemetry|Telemetry]]
-short desc
-
-# [[Steering and Braking|Steering and Braking]]
-short desc
-
-# [[Skills|Skills]]
-ligma
+# [[Best Practices]]
+Short desc
