@@ -41,6 +41,7 @@ Our basic Kanban structure is as follows: todo, in progress, waiting for review,
 
 ### Weekly Touchbase
 At some point every week, every member should briefly summarize to a lead what they've done in the past week and what they plan on doing in the next week. Ideally, this takes place in the beginning of every meeting so everyone can be updated on what everyone else is doing and so we can find a time on everyone's schedules (only have to provide an update once a week). This is also a time to talk about any general ideas or concerns. Please feel free to participate in all discussions, even ones you aren’t directly involved in. 
+During the meeting, we also update the kanban/other tracking software.  
 After the meeting, I will post meeting notes so everyone can keep track of what they and other people are doing.  
 
 ### Ordering Parts
