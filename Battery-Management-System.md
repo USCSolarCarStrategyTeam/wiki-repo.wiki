@@ -13,7 +13,7 @@ The Orion BMS 2 is an off-the-shelf BMS.
 
 
 ### Voltage Sensing
-https://www.youtube.com/watch?v=jEbeeP68KsE
+
 
 ### Current Sensing
 
@@ -22,3 +22,4 @@ https://www.youtube.com/watch?v=jEbeeP68KsE
 
 
 ### Isolation Monitoring
+[Youtube: Tesla Plaid High Voltage Isolation Detection](https://www.youtube.com/watch?v=jEbeeP68KsE)
