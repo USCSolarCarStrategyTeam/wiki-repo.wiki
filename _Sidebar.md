@@ -19,7 +19,7 @@
     * [[Drivetrain]]
       * [[Motor]]
       * [[Motor Controller]]
-      * [[Motor Controller (and MPPT?) Enclosure]]
+      * [[Rear Shelf]]
     * [[HV Component Library]]
   * [[LV]]
     * [[Telemetry]]
