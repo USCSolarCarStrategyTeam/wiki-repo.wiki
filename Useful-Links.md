@@ -1,6 +1,7 @@
 # PCB Design
 ## Basic Info
 [KiCad Tutorial - Digikey](https://www.youtube.com/playlist?list=PL3bNyZYHcRSUhUXUt51W6nKvxx2ORvUQB)
+
 [Ray's Kicad Tutorial Slides](https://docs.google.com/presentation/d/18erh1lkDqCLgU11zQxEhp-ulk0o-IUBMyY1QT-BFRLs/edit?usp=sharing)
 
 ## More Advanced Concepts
