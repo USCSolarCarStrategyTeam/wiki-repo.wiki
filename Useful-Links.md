@@ -22,9 +22,13 @@
 [CAN Bus Properties and Troubleshooting](https://www.youtube.com/watch?v=ulcKnrPmJqM)
 
 # High Voltage
+[Battery University](https://batteryuniversity.com/articles)
+
 [Tesla Plaid High Voltage Isolation Detection](https://www.youtube.com/watch?v=jEbeeP68KsE)
 
-[Battery University](https://batteryuniversity.com/articles)
+[Chevrolet Bolt EV 57kWh Battery Removal](https://www.youtube.com/watch?v=N3G8JGsEjPA)
+
+[Chevrolet Bolt EV Battery Disassembly](https://www.youtube.com/watch?v=ssU2mjiNi_Q)
 
 # Miscellaneous
 [Understanding the Finite Element Method](https://www.youtube.com/watch?v=GHjopp47vvQ)
