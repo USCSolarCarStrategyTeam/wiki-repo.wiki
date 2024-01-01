@@ -41,6 +41,7 @@
     * [[HV Design]]
     * [[Soldering]]
     * [[KiCAD]]
+    * [[Useful Links]]
 * [[Mechanical Subteam]]
   * [[Aero and Structures Division]]
     * [[Cockpit]]
