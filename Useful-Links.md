@@ -22,6 +22,8 @@
 # CAN Bus
 [CAN Bus Properties and Troubleshooting](https://www.youtube.com/watch?v=ulcKnrPmJqM)
 
+[CAN Bus is Simple and Actually Really Cool | Explained by Ken Tindell](https://www.youtube.com/watch?v=OqN7xNn92pc)
+
 # High Voltage
 [Battery University](https://batteryuniversity.com/articles)
 
