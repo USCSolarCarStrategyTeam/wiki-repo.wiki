@@ -19,6 +19,8 @@
 
 [The Extreme Importance of PC Board Stack-Up with Rick Hartley](https://resources.altium.com/p/the-extreme-importance-of-pc-board-stack-up-rick-hartley)
 
+[Types of PCB Grounding Explained | PCB Layout](https://www.youtube.com/watch?v=19WnYPhNOH0)
+
 # CAN Bus
 [CAN Bus Properties and Troubleshooting](https://www.youtube.com/watch?v=ulcKnrPmJqM)
 
