@@ -22,6 +22,7 @@
 [Types of PCB Grounding Explained | PCB Layout](https://www.youtube.com/watch?v=19WnYPhNOH0)
 
 # CAN Bus
+[CAN Bus: A Beginners Guide Part 1](https://www.youtube.com/watch?v=YBrU_eZM110)
 [CAN Bus Properties and Troubleshooting](https://www.youtube.com/watch?v=ulcKnrPmJqM)
 
 [CAN Bus is Simple and Actually Really Cool | Explained by Ken Tindell](https://www.youtube.com/watch?v=OqN7xNn92pc)
